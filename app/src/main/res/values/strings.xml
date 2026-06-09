@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Classes</string>
+    <string name="please_enter_your_name">Please enter your name</string>
+    <string name="results_will_appear_here">Results will appear here</string>
+    <string name="saved_contact_will_appear_here">Saved contact will appear here</string>
+    <string name="please_enter_your_phone_number">please enter your phone number</string>
+    <string name="please_enter_your_email_address">please enter your email address</string>
+</resources>
